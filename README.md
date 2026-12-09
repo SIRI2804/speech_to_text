@@ -1,9 +1,20 @@
+---
+title: Speech to Text
+emoji: 🎙️
+colorFrom: purple
+colorTo: pink
+sdk: docker
+app_port: 7860
+---
+
 # 🎙️ Speech to Text (Hindi + English)
 
 A web app that transcribes speech in real time, including sentences that mix Hindi and English (Hinglish), and stores every transcription in a database with a full history dashboard (create, read, update, delete).
 
+**Live demo:** `<add your deployed link here>`
+**Repository:** `<add your GitHub link here>`
 
-**Repository:** `<https://github.com/SIRI2804/speech_to_text>`
+![Screenshot](screenshot.png)
 
 ## Features
 
